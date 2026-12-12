@@ -1,6 +1,5 @@
 // Package update implements the in-app update flow: GitHub release check,
 // download, and macOS .app bundle self-replacement.
-// 설계: docs/superpowers/specs/2026-07-05-in-app-update-design.md
 package update
 
 import (

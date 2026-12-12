@@ -2,7 +2,6 @@
 // 실행: go run scripts/gen-icon.go
 // 디자인: 랜딩 로고 "라이브 포인트" — 라운드 사각형(135deg, #4f8cff → #9f6bff)
 // + 흰 차트 라인(M자 산 모양) + 라인 끝 데이터 점
-// 스펙: docs/superpowers/specs/2026-07-05-app-icon-redesign-design.md
 //go:build ignore
 
 package main
