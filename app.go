@@ -308,7 +308,7 @@ func (a *App) RecordedTopics() []string {
 // GetVersion returns the app version injected at build time ("dev" for local builds).
 func (a *App) GetVersion() string { return version }
 
-// --- In-app update (spec: docs/superpowers/specs/2026-07-05-in-app-update-design.md) ---
+// --- In-app update ---
 
 // checkForUpdate queries GitHub once and stores/broadcasts the result.
 // 실패는 로그만 남기고 무시한다(다음 실행에서 재시도되는 셈).

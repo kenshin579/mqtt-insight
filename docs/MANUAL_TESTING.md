@@ -1,7 +1,7 @@
 # mqtt-insight 수동 E2E 체크리스트 (redesign)
 
-릴리스/머지 전 실제 GUI로 확인하는 시나리오. 각 항목에 관련 요구사항 레지스트리 ID를 괄호로 병기했다
-(`docs/superpowers/specs/2026-07-03-redesign-inventory.md` 참조). 프로토타입과 나란히 비교할 때는
+릴리스/머지 전 실제 GUI로 확인하는 시나리오. 각 항목에 관련 요구사항 레지스트리 ID를 괄호로 병기했다.
+프로토타입과 나란히 비교할 때는
 `docs/design/first-redesign/MQTT Insight Redesign.dc.html`을 기준으로 삼는다.
 
 ## 준비
@@ -230,8 +230,7 @@ file -I docs/MANUAL_TESTING.md
 
 ## 대용량 트래픽 (2026-07-25 성능 개선)
 
-고부하 브로커(수백 msg/s 이상)에 연결한 뒤 확인한다. 브릿지 트래픽 자체는 이미 실측해
-`docs/superpowers/specs/2026-07-25-high-volume-performance-design.md` §3.4에 기록돼 있으므로,
+고부하 브로커(수백 msg/s 이상)에 연결한 뒤 확인한다. 브릿지 트래픽 자체는 이미 실측했으므로,
 여기서는 GUI가 있어야만 확인 가능한 항목만 다룬다.
 
 - [ ] 구독 직후 center가 빈 상태("토픽을 선택하세요")이고, 메시지가 그려지지 않는다

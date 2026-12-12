@@ -43,9 +43,9 @@ Wails 앱: Go 백엔드와 React 프론트엔드가 한 프로세스에서 돌�
 
 **프론트 구조** (`frontend/src/`): `lib/`은 순수 함수 모듈로 vitest 테스트가 같은 위치에 있음 (payload 포맷, diff, MQTT 토픽 매칭, 차트 시리즈 등). 차트는 uPlot(`UPlotChart.tsx`), 트리는 react-arborist, 메시지 리스트는 react-window 가상화.
 
-## 설계 문서
+## 수동 테스트
 
-`docs/superpowers/specs/`(설계)와 `plans/`(구현 계획)에 기능별 스펙이 날짜 prefix로 쌓여 있다. 기능의 의도나 요구사항이 궁금하면 여기부터 볼 것. 수동 테스트 체크리스트는 `docs/MANUAL_TESTING.md`.
+수동 테스트 체크리스트는 `docs/MANUAL_TESTING.md`.
 
 ## Git
 

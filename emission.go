@@ -14,7 +14,7 @@ import (
 // focused subtree, the tree emits every 500ms and only when it changed, and the
 // rate emits once a second.
 
-// Emission budget — see docs/superpowers/specs/2026-07-25-high-volume-performance-design.md §2.1
+// Emission budget
 const (
 	treeEmitInterval    = 500 * time.Millisecond
 	rateEmitInterval    = time.Second
